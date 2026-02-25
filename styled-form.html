@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coding bootcamp registration form</title>
+    <link rel="stylesheet" href="form-styles.css">
+</head>
+<body>
+    <header>
+        <h1>Coding bootcamp registration</h1>
+        <p>Join 10,000 students to code</p>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+
+<section>
+    <h2>personal information</h2>
+
+    <div>
+        <label for="full name">Full name</label><br>
+        <input type="text"
+        id="full name"
+        name="full name"
+        placeholder="enter full name"
+        required
+        minlength="3">
+    </div>
+<br>
+
+    <div>
+        <label for="email">Email adress :-</label><br>
+        <input type="email" title="please enter a valid email"
+        id="email"
+        name="email"
+        placeholder="yourEmail@example.com"
+        required>
+    </div>
+<br>
+
+
+    <div>
+        <label for="phone">Enter phone no.</label><br>
+        <input type="tel"
+        id="phone"
+        name="phone"
+        placeholder="+91***********">
+    </div><br>
+
+    <div>
+        <label for="DOB">Date of birth</label><br>
+        <input type="date" name="DOB" id="DOB" required>
+    </div><br>
+
+    <div>
+        <label>gender</label><br>
+        <label>
+            <input type="radio" name="gender" value="male">male
+        </label>
+        <label>
+            <input type="radio" name="gender" value="female">female
+        </label>
+        <label>
+            <input type="radio" name="gender" value="others">others
+        </label>
+        <label>
+            <input type="radio" name="gender" value="prefer not to say">prefer not to say
+        </label>
+    </div>
+</section>
+        <hr>
+      <!-- course selection section-->
+
+      <section>
+        <h2>course selection details</h2>
+        
+        <div>
+            <label for="course">select course *</label><br>
+            <select name="course" id="course" required>
+                <option value="">choose a course</option>
+                <option value="Web-dev">Web development bootcamp</option>
+                <option value="Dev-ops">Devops bootcamp</option>
+                <option value="full-stack">full stack bootcamp</option>
+                <option value="ui-ux">ui/ux designing</option>
+                <option value="data-science">data science bootcamp</option>
+            </select>
+        </div>
+        <br>
+
+        <div>
+            <label for="experience">coding experience level *</label><br>
+            <select name="experience" id="experience">
+                <option value="">select experience level</option>
+                <option value="beginner">beginner(No experience)</option>
+                <option value="intermediate">intermediate(some experience)</option>
+                <option value="advanced">advanced(professional experience)</option>
+            </select>
+        </div><br>
+
+        <div>
+            <label>learning goals(select all that apply)</label><br>
+            <label>
+                <input type="checkbox" name="goals" value="career-change">career change
+            </label><br>
+             <label>
+                <input type="checkbox" name="goals" value="freelance">freelance
+            </label><br>
+             <label>
+                <input type="checkbox" name="goals" value="startup">startup
+            </label><br>
+             <label>
+                <input type="checkbox" name="goals" value="skill-up">skill-up
+            </label><br>
+             <label>
+                <input type="checkbox" name="goals" value="hobby">hobby
+            </label><br>
+        </div>
+        <br>
+
+        <div>
+          <label for="start-date">course start date*</label><br>
+          <input type="date"
+          name="start-date"
+          id="start-date"
+          required>
+        </div>
+      </section>
+        <hr>
+
+        <!--Additional information section-->
+
+        <fieldset class="highlight-box">
+
+            
+        <section>
+        <h2>Additional information</h2><br>
+       <div>
+        <label for="heard-from">where do you hear this from *</label>
+        <select name="heard-from" id="heard-from">
+            <option value="">select an option</option>
+            <option value="social-media">social media</option>
+            <option value="ad">advertisement</option>
+            <option value="google">google search</option>
+            <option value="friend">friends<friends>
+            <option value="others">others</option>
+        </select>
+</div><br>
+
+<div>
+    <label for="motivation">tell us about your motives and goals..</label><br>
+    <textarea name="motivation"
+     id="motivation" 
+    rows="10" 
+    cols="50" 
+    placeholder="write your thoughts here.."
+     required
+     minlength="50"></textarea>
+</div>
+<br>
+<div>
+    <label for="weekly-time">weekly committed time..(in hours)</label>
+    <input type="number"
+    id="weekly-time"
+    name="weekly-time"
+    min="5"
+    max="40"
+    value="10">
+</div>
+<br>
+
+<div>
+    <label for="terms">
+        <input type="checkbox"
+         name="terms"
+          id="terms"
+          required>I accept all terms and conditions
+    </label>
+</div>
+ <br>
+
+ <div>
+    <label for="newsletter">
+        <input type="checkbox"
+         name="newsletter"
+          id="newsletter"
+          required>send me learning updates and resources
+    </label>
+</div>
+ <br>
+ <div>
+    <button type="submit">submit form</button>
+    <button type="reset">clear form</button>
+ </div>
+</section>
+</fieldset>
+       </form>
+
+    </main>
+   <footer>
+    <p>*requires fields</p>
+     <p>&copy; 2025 Coding Bootcamp | <a href="#">Privacy Policy</a> | <a href="#">Contact Us</a></p>
+   </footer>
+</body>
+</html>
